@@ -16,3 +16,9 @@
 [submodule "VoxelEngine"]
 	path = VoxelEngine
 	url = https://github.com/Nadelio/VoxelEngine
+[submodule "PPM Shaders"]
+	path = PPM-Shaders
+	url = https://github.com/Nadelio/PPM-Shaders.git
+[submodule "WAV Audio"]
+	path = WAV-Audio
+	url = https://github.com/Nadelio/WAV-Audio.git

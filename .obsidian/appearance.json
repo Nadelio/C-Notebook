@@ -1,6 +1,7 @@
 {
   "cssTheme": "Obsidian gruvbox",
-  "monospaceFontFamily": "Fira Code",
-  "textFontFamily": "Fira Code",
-  "interfaceFontFamily": "Fira Code"
+  "monospaceFontFamily": "Iosevka Term,Fira Code,Iosevka",
+  "textFontFamily": "Iosevka Term,Fira Code,Iosevka",
+  "interfaceFontFamily": "Iosevka Term,Fira Code,Iosevka",
+  "showRibbon": true
 }
