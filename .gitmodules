@@ -13,6 +13,9 @@
 [submodule "SimpleSlicesLibrary"]
 	path = SimpleSlicesLibrary
 	url = https://github.com/Nadelio/SimpleSlicesLibrary
+[submodule "SimpleArrayLibrary"]
+	path = SimpleArrayLibrary
+	url = https://github.com/Nadelio/SimpleArrayLibrary
 [submodule "VoxelEngine"]
 	path = VoxelEngine
 	url = https://github.com/Nadelio/VoxelEngine
